@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#1b0a13"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#100710"/>
+<defs><radialGradient id="flare"><stop stop-color="#f02f12"/><stop offset=".4" stop-color="#9c0b14"/><stop offset="1" stop-color="#270312" stop-opacity="0"/></radialGradient><linearGradient id="night" x2="1" y2="1"><stop stop-color="#230910"/><stop offset=".65" stop-color="#0b060f"/></linearGradient></defs>
+<ellipse cx="540" cy="55" rx="275" ry="115" fill="url(#flare)"/><ellipse cx="540" cy="51" rx="107" ry="10" transform="rotate(-16 540 51)" stroke="#ff9654" fill="none"/><circle cx="540" cy="51" r="31" fill="#100107" stroke="#ff561f" stroke-width="9"/><circle cx="540" cy="51" r="31" fill="#100107" stroke="#fff1b9" stroke-width="3"/>
 <text x="24" y="46" fill="#ffd087" font-size="32" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Activity Monitor</text>
 <text x="26" y="76" fill="#d0aea2" font-size="18" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">NEXxUS-07    /    Public GitHub activity</text>
 <text x="1052" y="44" fill="#ffd087" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">●   SNAPSHOT     2026-12-19 UTC</text>
 <text x="1052" y="76" fill="#fff0d7" font-size="18" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">9 original repositories  ·  13 languages</text>
-<rect x="20" y="100" width="320" height="550" rx="10" fill="#0c060e"/>
+<rect x="20" y="100" width="320" height="550" rx="10" fill="url(#night)"/>
 <text x="38" y="137" fill="#ffd087" font-size="19" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">✦</text>
 <text x="65" y="137" fill="#fff0d7" font-size="20" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Code by language</text>
 <rect x="40" y="155" width="280" height="1" rx="3" fill="#41212a"/>
-<rect x="354" y="100" width="706" height="270" rx="10" fill="#0c060e"/>
+<rect x="354" y="100" width="706" height="270" rx="10" fill="url(#night)"/>
 <text x="372" y="137" fill="#ff6748" font-size="19" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">✦</text>
 <text x="399" y="137" fill="#fff0d7" font-size="20" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Activity history</text>
 <rect x="374" y="155" width="666" height="1" rx="3" fill="#41212a"/>
-<rect x="354" y="384" width="370" height="266" rx="10" fill="#0c060e"/>
+<rect x="354" y="384" width="370" height="266" rx="10" fill="url(#night)"/>
 <text x="372" y="421" fill="#ff9c60" font-size="19" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">✦</text>
 <text x="399" y="421" fill="#fff0d7" font-size="20" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Featured repositories</text>
 <rect x="374" y="439" width="330" height="1" rx="3" fill="#41212a"/>
-<rect x="738" y="384" width="322" height="266" rx="10" fill="#0c060e"/>
+<rect x="738" y="384" width="322" height="266" rx="10" fill="url(#night)"/>
 <text x="756" y="421" fill="#ffeaaf" font-size="19" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">✦</text>
 <text x="783" y="421" fill="#fff0d7" font-size="20" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Event breakdown</text>
 <rect x="758" y="439" width="282" height="1" rx="3" fill="#41212a"/>

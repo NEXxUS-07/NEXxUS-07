@@ -18,13 +18,15 @@ events=[e for e in events if e['created_at'][:10] in days]
 colors=['#ffd087','#ff6748','#ff9c60','#ffeaaf','#e6486c']
 green,cyan,purple,gold,pink=colors
 white='#fff0d7'; gray='#d0aea2';grid='#41212a'
-svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#1b0a13"/>']
+svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#100710"/>']
 add=svg.append
+add('<defs><radialGradient id="flare"><stop stop-color="#f02f12"/><stop offset=".4" stop-color="#9c0b14"/><stop offset="1" stop-color="#270312" stop-opacity="0"/></radialGradient><linearGradient id="night" x2="1" y2="1"><stop stop-color="#230910"/><stop offset=".65" stop-color="#0b060f"/></linearGradient></defs>')
+add('<ellipse cx="540" cy="55" rx="275" ry="115" fill="url(#flare)"/><ellipse cx="540" cy="51" rx="107" ry="10" transform="rotate(-16 540 51)" stroke="#ff9654" fill="none"/><circle cx="540" cy="51" r="31" fill="#100107" stroke="#ff561f" stroke-width="9"/><circle cx="540" cy="51" r="31" fill="#100107" stroke="#fff1b9" stroke-width="3"/>')
 def text(x,y,s,z=18,c=white,anchor='start',bold=400):
     add(f'<text x="{x}" y="{y}" fill="{c}" font-size="{z}" font-weight="{bold}" text-anchor="{anchor}" font-family="DejaVu Sans,Arial,sans-serif">{html.escape(str(s))}</text>')
 def rect(x,y,w,h,c,r=3):add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>')
 def panel(x,y,w,h,title,c):
-    rect(x,y,w,h,'#0c060e',10);text(x+18,y+37,'✦',19,c)
+    rect(x,y,w,h,'url(#night)',10);text(x+18,y+37,'✦',19,c)
     text(x+45,y+37,title,20,white,'start',700)
     rect(x+20,y+55,w-40,1,grid)
 text(24,46,'Activity Monitor',32,green,'start',700)
@@ -75,4 +77,17 @@ for i,(name,n) in enumerate([('Pull requests',types['PullRequestEvent']),('Pushe
     rect(758,y+9,280,6,grid);rect(758,y+9,280*n/max(1,len(events)),6,colors[[1,0,2,3][i]])
 text(758,640,'Public events · 14 days',15,gray)
 add('</svg>')
-open('monitor.svg','w').write('\n'.join(svg))
+
+# A content-specific URL keeps the GitHub image cache in sync with the README.
+from pathlib import Path
+import hashlib,re
+data='\n'.join(svg)
+output=Path('activity')/('eclipse-'+hashlib.sha256(data.encode()).hexdigest()[:14]+'.svg')
+readme=Path('README.md')
+updated,n=re.subn(r'\./activity/eclipse-[a-f0-9]+\.svg','./'+str(output),readme.read_text())
+assert n==1
+output.write_text(data)
+readme.write_text(updated)
+for old in output.parent.glob('eclipse-*.svg'):
+    if old!=output:old.unlink()
+Path('monitor.svg').write_text(data)
