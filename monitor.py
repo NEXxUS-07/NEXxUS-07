@@ -15,20 +15,20 @@ for r in repos:
 today=dt.datetime.now(dt.timezone.utc).date()
 days=[str(today-dt.timedelta(days=i)) for i in reversed(range(14))]
 events=[e for e in events if e['created_at'][:10] in days]
-colors=['#36e68b','#36d8ef','#b898ff','#ffcf58','#fa729e']
+colors=['#ffd087','#ff6748','#ff9c60','#ffeaaf','#e6486c']
 green,cyan,purple,gold,pink=colors
-white='#f3faf9'; gray='#9eafba';grid='#21313b'
-svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#10161d"/>']
+white='#fff0d7'; gray='#d0aea2';grid='#41212a'
+svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#1b0a13"/>']
 add=svg.append
 def text(x,y,s,z=18,c=white,anchor='start',bold=400):
     add(f'<text x="{x}" y="{y}" fill="{c}" font-size="{z}" font-weight="{bold}" text-anchor="{anchor}" font-family="DejaVu Sans,Arial,sans-serif">{html.escape(str(s))}</text>')
 def rect(x,y,w,h,c,r=3):add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>')
 def panel(x,y,w,h,title,c):
-    rect(x,y,w,h,'#080d12',10);rect(x+20,y+21,5,18,c)
-    text(x+36,y+37,title,20,white,'start',700)
+    rect(x,y,w,h,'#0c060e',10);text(x+18,y+37,'✦',19,c)
+    text(x+45,y+37,title,20,white,'start',700)
     rect(x+20,y+55,w-40,1,grid)
-text(24,46,'Monitor Board',32,white,'start',700)
-text(26,76,'Kaushik DB   /   Public GitHub activity',18,gray)
+text(24,46,'Activity Monitor',32,green,'start',700)
+text(26,76,'NEXxUS-07    /    Public GitHub activity',18,gray)
 text(1052,44,'●   SNAPSHOT     '+str(today)+' UTC',16,green,'end')
 text(1052,76,f'{len(repos)} original repositories  ·  {len(languages)} languages',18,white,'end')
 panel(20,100,320,550,'Code by language',green)
@@ -71,8 +71,8 @@ for i,(repo,label) in enumerate([('SkinFair','SkinFair'),('NEXXSNAP','NEXXSNAP')
     if i<3:rect(376,y+15,326,1,grid)
 types=collections.Counter(e['type'] for e in events)
 for i,(name,n) in enumerate([('Pull requests',types['PullRequestEvent']),('Pushes',types['PushEvent']),('Creates',types['CreateEvent']),('Other',sum(v for k,v in types.items() if k not in ('PullRequestEvent','PushEvent','CreateEvent')))]):
-    y=471+i*43;text(758,y,name,16);text(1038,y,n,16,colors[i],'end')
-    rect(758,y+9,280,6,grid);rect(758,y+9,280*n/max(1,len(events)),6,colors[i])
-text(758,635,'Recent public feed · 14 days',15,gray)
+    y=471+i*43;text(758,y,name,16);text(1038,y,n,16,colors[[1,0,2,3][i]],'end')
+    rect(758,y+9,280,6,grid);rect(758,y+9,280*n/max(1,len(events)),6,colors[[1,0,2,3][i]])
+text(758,640,'Public events · 14 days',15,gray)
 add('</svg>')
 open('monitor.svg','w').write('\n'.join(svg))

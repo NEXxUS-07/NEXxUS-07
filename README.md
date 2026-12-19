@@ -1,4 +1,4 @@
-# Kaushik DB · @NEXxUS-07
+[![Kaushik DB · AI, full-stack development and security · Puttur, India](./eclipse.png)](https://kaushiknexx.vercel.app/)
 
 I build AI tools and full-stack applications with a focus on security. I’m studying Information Science and Engineering at NMAM Institute of Technology in Karnataka, India.
 
@@ -6,7 +6,7 @@ I build AI tools and full-stack applications with a focus on security. I’m stu
 
 [![Monitor board showing my code language breakdown, recent public GitHub events and featured repositories](./monitor.svg)](https://github.com/NEXxUS-07?tab=repositories)
 
-### Selected projects
+### ✦ Selected projects
 
 | Project | What I built |
 | --- | --- |
