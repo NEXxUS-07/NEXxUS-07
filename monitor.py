@@ -1,0 +1,78 @@
+import os, json, urllib.request, datetime as dt, collections, html, math
+user='NEXxUS-07'
+def get(path):
+    headers={'User-Agent':'Kaushik-Profile-Monitor'}
+    if os.getenv('GH_TOKEN'):headers['Authorization']='Bearer '+os.environ['GH_TOKEN']
+    with urllib.request.urlopen(urllib.request.Request('https://api.github.com/'+path,headers=headers),timeout=20) as f:return json.load(f)
+repos=[r for r in get('users/'+user+'/repos?per_page=100') if not r['private'] and not r['fork'] and r['name'].lower()!=user.lower()]
+events=[e for e in get('users/'+user+'/events/public') if e['repo']['name'].split('/')[-1].lower()!=user.lower()]
+languages=collections.Counter()
+stack={}
+for r in repos:
+    data=get('repos/'+r['full_name']+'/languages')
+    languages.update(data)
+    stack[r['name']]=next(iter(data),'—')
+today=dt.datetime.now(dt.timezone.utc).date()
+days=[str(today-dt.timedelta(days=i)) for i in reversed(range(14))]
+events=[e for e in events if e['created_at'][:10] in days]
+colors=['#36e68b','#36d8ef','#b898ff','#ffcf58','#fa729e']
+green,cyan,purple,gold,pink=colors
+white='#f3faf9'; gray='#9eafba';grid='#21313b'
+svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670"><rect width="1080" height="670" rx="16" fill="#10161d"/>']
+add=svg.append
+def text(x,y,s,z=18,c=white,anchor='start',bold=400):
+    add(f'<text x="{x}" y="{y}" fill="{c}" font-size="{z}" font-weight="{bold}" text-anchor="{anchor}" font-family="DejaVu Sans,Arial,sans-serif">{html.escape(str(s))}</text>')
+def rect(x,y,w,h,c,r=3):add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>')
+def panel(x,y,w,h,title,c):
+    rect(x,y,w,h,'#080d12',10);rect(x+20,y+21,5,18,c)
+    text(x+36,y+37,title,20,white,'start',700)
+    rect(x+20,y+55,w-40,1,grid)
+text(24,46,'Monitor Board',32,white,'start',700)
+text(26,76,'Kaushik DB   /   Public GitHub activity',18,gray)
+text(1052,44,'●   SNAPSHOT     '+str(today)+' UTC',16,green,'end')
+text(1052,76,f'{len(repos)} original repositories  ·  {len(languages)} languages',18,white,'end')
+panel(20,100,320,550,'Code by language',green)
+panel(354,100,706,270,'Activity history',cyan)
+panel(354,384,370,266,'Featured repositories',purple)
+panel(738,384,322,266,'Event breakdown',gold)
+total=sum(languages.values()) or 1
+top=languages.most_common(4)
+top.append(('Other',total-sum(n for _,n in top)))
+def arc(start,end,color):
+    def point(p):return f'{180-111*math.cos(p*math.pi):.2f} {302-111*math.sin(p*math.pi):.2f}'
+    add(f'<path d="M{point(start)} A111 111 0 0 1 {point(end)}" fill="none" stroke="{color}" stroke-width="22"/>')
+pos=0
+for i,(name,n) in enumerate(top):
+    f=n/total
+    if f>.004:arc(pos,pos+f-.004,colors[i])
+    pos+=f
+    y=364+i*51
+    text(42,y,name,17);text(316,y,f'{100*f:.1f}%',17,colors[i],'end')
+    rect(42,y+10,274,7,grid);rect(42,y+10,274*f,7,colors[i])
+text(180,280,f'{total/1e6:.1f} MB',30,white,'middle',700)
+text(180,308,'source code',16,gray,'middle')
+text(42,632,'GitHub language bytes',15,gray)
+text(1038,137,'14 days  /  UTC',16,gray,'end')
+series=[]
+for typ in ['PushEvent','PullRequestEvent']:
+    series.append([sum(e['type']==typ and e['created_at'][:10]==d for e in events) for d in days])
+scale=max(4,math.ceil(max(map(max,series))/4)*4)
+for j in range(5):
+    y=292-28*j;rect(404,y,625,1,grid);text(393,y+5,j*scale//4,14,gray,'end')
+for i in [0,3,6,9,13]:text(405+48*i,315,days[i][5:],14,gray,'middle')
+for arr,c,x,name in zip(series,[green,cyan],[383,563],['Pushes','PR events']):
+    pts=' '.join(f'{405+48*i},{292-112*n/scale}' for i,n in enumerate(arr))
+    add(f'<polygon points="405,292 {pts} 1029,292" fill="{c}" opacity=".09"/><polyline points="{pts}" stroke="{c}" stroke-width="3" stroke-linejoin="round" fill="none"/>')
+    for i,n in enumerate(arr):
+        if n:add(f'<circle cx="{405+48*i}" cy="{292-112*n/scale}" r="4" fill="{c}"/>')
+    rect(x,340,21,4,c);text(x+30,347,name+'  '+str(sum(arr)),16,c)
+for i,(repo,label) in enumerate([('SkinFair','SkinFair'),('NEXXSNAP','NEXXSNAP'),('NEXXUS-WIFI-TOOLS','WiFi tools'),('Portfolio','Portfolio')]):
+    y=480+46*i;text(376,y,label,18);text(702,y,stack.get(repo,'—'),17,cyan,'end')
+    if i<3:rect(376,y+15,326,1,grid)
+types=collections.Counter(e['type'] for e in events)
+for i,(name,n) in enumerate([('Pull requests',types['PullRequestEvent']),('Pushes',types['PushEvent']),('Creates',types['CreateEvent']),('Other',sum(v for k,v in types.items() if k not in ('PullRequestEvent','PushEvent','CreateEvent')))]):
+    y=471+i*43;text(758,y,name,16);text(1038,y,n,16,colors[i],'end')
+    rect(758,y+9,280,6,grid);rect(758,y+9,280*n/max(1,len(events)),6,colors[i])
+text(758,635,'Recent public feed · 14 days',15,gray)
+add('</svg>')
+open('monitor.svg','w').write('\n'.join(svg))
