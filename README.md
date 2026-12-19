@@ -1,7 +1,5 @@
 [![Kaushik DB · AI, full-stack development and security · Puttur, India](./eclipse.png)](https://kaushiknexx.vercel.app/)
 
-I build AI tools and full-stack applications with a focus on security. I’m studying Information Science and Engineering at NMAM Institute of Technology in Karnataka, India.
-
 <p align="center"><a href="https://kaushiknexx.vercel.app/"><img src="./visuals/site.png" width="32%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/kaushikdb/"><img src="./visuals/social.png" width="32%" alt="LinkedIn"></a> <a href="https://github.com/NEXxUS-07?tab=repositories"><img src="./visuals/repos.png" width="32%" alt="All repositories"></a></p>
 
 [![Monitor board showing my code language breakdown, recent public GitHub events and featured repositories](./activity/eclipse-b3c13c1bcd0087.svg)](https://github.com/NEXxUS-07?tab=repositories)
