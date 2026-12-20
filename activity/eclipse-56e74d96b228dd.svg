@@ -3,7 +3,7 @@
 <ellipse cx="540" cy="55" rx="275" ry="115" fill="url(#flare)"/><ellipse cx="540" cy="51" rx="107" ry="10" transform="rotate(-16 540 51)" stroke="#ff9654" fill="none"/><circle cx="540" cy="51" r="31" fill="#100107" stroke="#ff561f" stroke-width="9"/><circle cx="540" cy="51" r="31" fill="#100107" stroke="#fff1b9" stroke-width="3"/>
 <text x="24" y="46" fill="#ffd087" font-size="32" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Activity Monitor</text>
 <text x="26" y="76" fill="#d0aea2" font-size="18" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">NEXxUS-07    /    Public GitHub activity</text>
-<text x="1052" y="44" fill="#ffd087" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">●   SNAPSHOT     2026-12-19 UTC</text>
+<text x="1052" y="44" fill="#ffd087" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">●   SNAPSHOT     2026-12-20 UTC</text>
 <text x="1052" y="76" fill="#fff0d7" font-size="18" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">9 original repositories  ·  13 languages</text>
 <rect x="20" y="100" width="320" height="550" rx="10" fill="url(#night)"/>
 <text x="38" y="137" fill="#ffd087" font-size="19" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">✦</text>
@@ -21,31 +21,31 @@
 <text x="756" y="421" fill="#ffeaaf" font-size="19" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">✦</text>
 <text x="783" y="421" fill="#fff0d7" font-size="20" font-weight="700" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Event breakdown</text>
 <rect x="758" y="439" width="282" height="1" rx="3" fill="#41212a"/>
-<path d="M69.00 302.00 A111 111 0 0 1 142.29 197.60" fill="none" stroke="#ffd087" stroke-width="22"/>
+<path d="M69.00 302.00 A111 111 0 0 1 141.93 197.73" fill="none" stroke="#ffd087" stroke-width="22"/>
 <text x="42" y="364" fill="#fff0d7" font-size="17" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Python</text>
-<text x="316" y="364" fill="#ffd087" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">39.4%</text>
+<text x="316" y="364" fill="#ffd087" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">39.3%</text>
 <rect x="42" y="374" width="274" height="7" rx="3" fill="#41212a"/>
-<rect x="42" y="374" width="107.86537083125663" height="7" rx="3" fill="#ffd087"/>
-<path d="M143.61 197.14 A111 111 0 0 1 242.48 210.26" fill="none" stroke="#ff6748" stroke-width="22"/>
+<rect x="42" y="374" width="107.56021456559395" height="7" rx="3" fill="#ffd087"/>
+<path d="M143.24 197.26 A111 111 0 0 1 242.70 210.40" fill="none" stroke="#ff6748" stroke-width="22"/>
 <text x="42" y="415" fill="#fff0d7" font-size="17" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">JavaScript</text>
-<text x="316" y="415" fill="#ff6748" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">30.1%</text>
+<text x="316" y="415" fill="#ff6748" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">30.2%</text>
 <rect x="42" y="425" width="274" height="7" rx="3" fill="#41212a"/>
-<rect x="42" y="425" width="82.37763415595917" height="7" rx="3" fill="#ff6748"/>
-<path d="M243.63 211.05 A111 111 0 0 1 281.24 256.50" fill="none" stroke="#ff9c60" stroke-width="22"/>
+<rect x="42" y="425" width="82.8849898077351" height="7" rx="3" fill="#ff6748"/>
+<path d="M243.84 211.20 A111 111 0 0 1 281.29 256.61" fill="none" stroke="#ff9c60" stroke-width="22"/>
 <text x="42" y="466" fill="#fff0d7" font-size="17" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">HTML</text>
 <text x="316" y="466" fill="#ff9c60" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">17.5%</text>
 <rect x="42" y="476" width="274" height="7" rx="3" fill="#41212a"/>
-<rect x="42" y="476" width="48.01352464065279" height="7" rx="3" fill="#ff9c60"/>
-<path d="M281.81 257.77 A111 111 0 0 1 287.79 275.52" fill="none" stroke="#ffeaaf" stroke-width="22"/>
+<rect x="42" y="476" width="47.9068270573877" height="7" rx="3" fill="#ff9c60"/>
+<path d="M281.86 257.88 A111 111 0 0 1 287.81 275.58" fill="none" stroke="#ffeaaf" stroke-width="22"/>
 <text x="42" y="517" fill="#fff0d7" font-size="17" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">TypeScript</text>
 <text x="316" y="517" fill="#ffeaaf" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">5.8%</text>
 <rect x="42" y="527" width="274" height="7" rx="3" fill="#41212a"/>
-<rect x="42" y="527" width="15.827823048554158" height="7" rx="3" fill="#ffeaaf"/>
-<path d="M288.12 276.87 A111 111 0 0 1 290.99 300.61" fill="none" stroke="#e6486c" stroke-width="22"/>
+<rect x="42" y="527" width="15.783045384157841" height="7" rx="3" fill="#ffeaaf"/>
+<path d="M288.13 276.94 A111 111 0 0 1 290.99 300.61" fill="none" stroke="#e6486c" stroke-width="22"/>
 <text x="42" y="568" fill="#fff0d7" font-size="17" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Other</text>
-<text x="316" y="568" fill="#e6486c" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">7.3%</text>
+<text x="316" y="568" fill="#e6486c" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">7.2%</text>
 <rect x="42" y="578" width="274" height="7" rx="3" fill="#41212a"/>
-<rect x="42" y="578" width="19.915647323577264" height="7" rx="3" fill="#e6486c"/>
+<rect x="42" y="578" width="19.864923185125424" height="7" rx="3" fill="#e6486c"/>
 <text x="180" y="280" fill="#fff0d7" font-size="30" font-weight="700" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">5.5 MB</text>
 <text x="180" y="308" fill="#d0aea2" font-size="16" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">source code</text>
 <text x="42" y="632" fill="#d0aea2" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">GitHub language bytes</text>
@@ -53,29 +53,29 @@
 <rect x="404" y="292" width="625" height="1" rx="3" fill="#41212a"/>
 <text x="393" y="297" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">0</text>
 <rect x="404" y="264" width="625" height="1" rx="3" fill="#41212a"/>
-<text x="393" y="269" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">2</text>
+<text x="393" y="269" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">3</text>
 <rect x="404" y="236" width="625" height="1" rx="3" fill="#41212a"/>
-<text x="393" y="241" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">4</text>
+<text x="393" y="241" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">6</text>
 <rect x="404" y="208" width="625" height="1" rx="3" fill="#41212a"/>
-<text x="393" y="213" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">6</text>
+<text x="393" y="213" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">9</text>
 <rect x="404" y="180" width="625" height="1" rx="3" fill="#41212a"/>
-<text x="393" y="185" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">8</text>
-<text x="405" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-06</text>
-<text x="549" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-09</text>
-<text x="693" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-12</text>
-<text x="837" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-15</text>
-<text x="1029" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-19</text>
-<polygon points="405,292 405,292.0 453,292.0 501,292.0 549,250.0 597,236.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,292.0 981,292.0 1029,292.0 1029,292" fill="#ffd087" opacity=".09"/><polyline points="405,292.0 453,292.0 501,292.0 549,250.0 597,236.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,292.0 981,292.0 1029,292.0" stroke="#ffd087" stroke-width="3" stroke-linejoin="round" fill="none"/>
-<circle cx="549" cy="250.0" r="4" fill="#ffd087"/>
-<circle cx="597" cy="236.0" r="4" fill="#ffd087"/>
+<text x="393" y="185" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">12</text>
+<text x="405" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-07</text>
+<text x="549" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-10</text>
+<text x="693" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-13</text>
+<text x="837" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-16</text>
+<text x="1029" y="315" fill="#d0aea2" font-size="14" font-weight="400" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">12-20</text>
+<polygon points="405,292 405,292.0 453,292.0 501,282.6666666666667 549,254.66666666666666 597,292.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,208.0 981,292.0 1029,292.0 1029,292" fill="#ffd087" opacity=".09"/><polyline points="405,292.0 453,292.0 501,282.6666666666667 549,254.66666666666666 597,292.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,208.0 981,292.0 1029,292.0" stroke="#ffd087" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<circle cx="501" cy="282.6666666666667" r="4" fill="#ffd087"/>
+<circle cx="549" cy="254.66666666666666" r="4" fill="#ffd087"/>
+<circle cx="933" cy="208.0" r="4" fill="#ffd087"/>
 <rect x="383" y="340" width="21" height="4" rx="3" fill="#ffd087"/>
-<text x="413" y="347" fill="#ffd087" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Pushes  7</text>
-<polygon points="405,292 405,292.0 453,292.0 501,292.0 549,264.0 597,208.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,292.0 981,236.0 1029,292.0 1029,292" fill="#ff6748" opacity=".09"/><polyline points="405,292.0 453,292.0 501,292.0 549,264.0 597,208.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,292.0 981,236.0 1029,292.0" stroke="#ff6748" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<text x="413" y="347" fill="#ffd087" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Pushes  14</text>
+<polygon points="405,292 405,292.0 453,292.0 501,292.0 549,264.0 597,292.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,254.66666666666666 981,292.0 1029,292.0 1029,292" fill="#ff6748" opacity=".09"/><polyline points="405,292.0 453,292.0 501,292.0 549,264.0 597,292.0 645,292.0 693,292.0 741,292.0 789,292.0 837,292.0 885,292.0 933,254.66666666666666 981,292.0 1029,292.0" stroke="#ff6748" stroke-width="3" stroke-linejoin="round" fill="none"/>
 <circle cx="549" cy="264.0" r="4" fill="#ff6748"/>
-<circle cx="597" cy="208.0" r="4" fill="#ff6748"/>
-<circle cx="981" cy="236.0" r="4" fill="#ff6748"/>
+<circle cx="933" cy="254.66666666666666" r="4" fill="#ff6748"/>
 <rect x="563" y="340" width="21" height="4" rx="3" fill="#ff6748"/>
-<text x="593" y="347" fill="#ff6748" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">PR events  12</text>
+<text x="593" y="347" fill="#ff6748" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">PR events  7</text>
 <text x="376" y="480" fill="#fff0d7" font-size="18" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">SkinFair</text>
 <text x="702" y="480" fill="#ff6748" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">JavaScript</text>
 <rect x="376" y="495" width="326" height="1" rx="3" fill="#41212a"/>
@@ -88,17 +88,17 @@
 <text x="376" y="618" fill="#fff0d7" font-size="18" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Portfolio</text>
 <text x="702" y="618" fill="#ff6748" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">JavaScript</text>
 <text x="758" y="471" fill="#fff0d7" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Pull requests</text>
-<text x="1038" y="471" fill="#ff6748" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">12</text>
+<text x="1038" y="471" fill="#ff6748" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">7</text>
 <rect x="758" y="480" width="280" height="6" rx="3" fill="#41212a"/>
-<rect x="758" y="480" width="124.44444444444444" height="6" rx="3" fill="#ff6748"/>
+<rect x="758" y="480" width="65.33333333333333" height="6" rx="3" fill="#ff6748"/>
 <text x="758" y="514" fill="#fff0d7" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Pushes</text>
-<text x="1038" y="514" fill="#ffd087" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">7</text>
+<text x="1038" y="514" fill="#ffd087" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">14</text>
 <rect x="758" y="523" width="280" height="6" rx="3" fill="#41212a"/>
-<rect x="758" y="523" width="72.5925925925926" height="6" rx="3" fill="#ffd087"/>
+<rect x="758" y="523" width="130.66666666666666" height="6" rx="3" fill="#ffd087"/>
 <text x="758" y="557" fill="#fff0d7" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Creates</text>
-<text x="1038" y="557" fill="#ff9c60" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">8</text>
+<text x="1038" y="557" fill="#ff9c60" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">9</text>
 <rect x="758" y="566" width="280" height="6" rx="3" fill="#41212a"/>
-<rect x="758" y="566" width="82.96296296296296" height="6" rx="3" fill="#ff9c60"/>
+<rect x="758" y="566" width="84.0" height="6" rx="3" fill="#ff9c60"/>
 <text x="758" y="600" fill="#fff0d7" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif">Other</text>
 <text x="1038" y="600" fill="#ffeaaf" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif">0</text>
 <rect x="758" y="609" width="280" height="6" rx="3" fill="#41212a"/>
