@@ -86,6 +86,6 @@ A separate model locates the affected area and covers 24 conditions. It reached 
 
 Updated daily from public GitHub data.
 
-[![Daily GitHub activity and language distribution](./activity/eclipse-874eb055a451ea.svg)](https://github.com/NEXxUS-07?tab=repositories)
+[![Daily GitHub activity and language distribution](./activity/eclipse-85dd832a79e5bd.svg)](https://github.com/NEXxUS-07?tab=repositories)
 
 </details>
