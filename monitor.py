@@ -76,7 +76,14 @@ for i,(name,n) in enumerate([('Pull requests',types['PullRequestEvent']),('Pushe
     y=471+i*43;text(758,y,name,16);text(1038,y,n,16,colors[[1,0,2,3][i]],'end')
     rect(758,y+9,280,6,grid);rect(758,y+9,280*n/max(1,len(events)),6,colors[[1,0,2,3][i]])
 text(758,640,'Public events · 14 days',15,gray)
-add('</svg>')
+add("""<style>
+@keyframes trace{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+polyline{stroke-dasharray:1400;animation:trace 2.4s ease-out}
+@keyframes expand{from{transform:scaleX(0)}}
+rect[height="7"],rect[height="6"]{transform-box:fill-box;transform-origin:left;animation:expand 1.2s ease-out}
+@keyframes blink{to{opacity:.5}}circle[r="4"]{animation:blink 2s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></svg>""")
 
 # A content-specific URL keeps the GitHub image cache in sync with the README.
 from pathlib import Path

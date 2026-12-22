@@ -1,19 +1,85 @@
-<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/cover.svg" width="100%" alt="Kaushik DB · NEXxUS-07 · Puttur, India. Information Science and Engineering at NMAM Institute of Technology. Open to entry-level roles."></a>
+<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/identity.svg" width="100%" alt="Kaushik DB · NEXxUS-07 · Puttur, India · AI, full-stack development and security · Class of 2027 · Open to entry-level roles"></a>
 
-<a href="https://github.com/NEXxUS-07/SkinFair"><img src="./sheets/feature.svg" width="100%" alt="SkinFair · 77.4% balanced accuracy on 1,503 held-out dermoscopy images. PyTorch, FastAPI and offline inference."></a>
+<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/nav0.svg" width="20%" alt="Portfolio"></a><a href="https://kaushiknexx.vercel.app/reading.html"><img src="./sheets/nav1.svg" width="20%" alt="Résumé"></a><a href="https://github.com/NEXxUS-07?tab=repositories"><img src="./sheets/nav2.svg" width="20%" alt="GitHub"></a><a href="https://www.linkedin.com/in/kaushikdb/"><img src="./sheets/nav3.svg" width="20%" alt="LinkedIn"></a><a href="https://kaushiknexx.vercel.app/#contact"><img src="./sheets/nav4.svg" width="20%" alt="Contact"></a>
 
-<a href="https://kaushiknexx.vercel.app/#projects"><img src="./sheets/showroom.svg" width="100%" alt="Project showroom · NEXXSNAP, WiFi monitoring and Steganography. Open the interactive 3D portfolio."></a>
+<a href="https://kaushiknexx.vercel.app/#projects"><img src="./sheets/reel.svg" width="100%" alt="Project reel · SkinFair, NEXXSNAP, WiFi monitoring and NWExX Stego. Open the interactive gallery."></a>
 
-<a href="https://kaushiknexx.vercel.app/reading.html"><img src="./sheets/about.svg" width="100%" alt="About Kaushik · B.Tech 2024–2027, Zephyr Best Intern, Internshala ethical hacking training, skills and résumé."></a>
+[SkinFair](https://github.com/NEXxUS-07/SkinFair) · [NEXXSNAP](https://github.com/NEXxUS-07/NEXXSNAP) · [WiFi tools](https://github.com/NEXxUS-07/NEXXUS-WIFI-TOOLS) · [Stego](https://github.com/NEXxUS-07/NWExX-SETGO) · [3D portfolio](https://github.com/NEXxUS-07/Portfolio)
 
-<a href="https://github.com/NEXxUS-07/NEXXSNAP"><img src="./sheets/work-0.svg" width="100%" alt="NEXXSNAP · Capture, redact and export bug reports locally in Chrome."></a>
+I study Information Science and Engineering at **NMAM Institute of Technology**. I build offline AI tools, browser extensions and network monitoring software.
 
-<a href="https://github.com/NEXxUS-07/NEXXUS-WIFI-TOOLS"><img src="./sheets/work-1.svg" width="100%" alt="WiFi monitoring · Discover devices and analyze traffic on authorized networks."></a>
+<details>
+<summary><strong>Project results, architecture & testing</strong></summary>
 
-<a href="https://github.com/NEXxUS-07/NWExX-SETGO"><img src="./sheets/work-2.svg" width="100%" alt="Steganography · Explore image data and web security in a Python toolkit."></a>
+I built a skin analysis platform for web, desktop and Android. Patients can run a model offline, share photos with their care team and review results with a doctor. Grad-CAM and SHAP help show what influenced each prediction.
 
-<a href="https://github.com/NEXxUS-07/Portfolio"><img src="./sheets/work-3.svg" width="100%" alt="Portfolio · Visit a 3D project gallery with adaptive rendering and sound."></a>
+On 1,503 held-out HAM10000 images, my ensemble achieved 77.4% balanced accuracy and 73.5% melanoma recall. I also audited performance across Fitzpatrick skin types and wrote 178 back-end tests and 8 end-to-end tests with Playwright.
 
-[![Daily GitHub activity and language distribution](./activity/eclipse-df42940e4f725a.svg)](https://github.com/NEXxUS-07?tab=repositories)
+For my final-year project I connected a React interface to FastAPI, packaged it with Electron and Capacitor, and added patient history, PDF reports and real-time messaging for care teams. Two-factor sign-in, passkeys and audit logs protect access.
 
-<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/link-0.svg" width="20%" alt="Portfolio"></a><a href="https://kaushiknexx.vercel.app/reading.html"><img src="./sheets/link-1.svg" width="20%" alt="Résumé"></a><a href="https://github.com/NEXxUS-07?tab=repositories"><img src="./sheets/link-2.svg" width="20%" alt="GitHub"></a><a href="https://www.linkedin.com/in/kaushikdb/"><img src="./sheets/link-3.svg" width="20%" alt="LinkedIn"></a><a href="https://kaushiknexx.vercel.app/#contact"><img src="./sheets/link-4.svg" width="20%" alt="Contact"></a>
+The dermoscopy ensemble combines EfficientNet, DINOv2, CLIP and PanDerm. In a class-balancing experiment, melanoma recall rose from 32.5% to 61.4%. Malignancy AUROC ranged from 0.772 to 0.901 across Fitzpatrick skin types. I generated synthetic training images using diffusion and added uncertainty checks and probability ranges to the results.
+
+A separate model locates the affected area and covers 24 conditions. It reached 72.2% balanced accuracy on 4,667 test photos. Retraining with SCIN raised phone-photo accuracy from 7.5% to 42.6%. The offline int8 ONNX classifier identified the photo type with 99.9% accuracy.
+
+**NEXXSNAP** — I built a side panel for turning screenshots into bug reports. Capture a region or tab, reorder, crop, blur, annotate and redact on an A4 canvas, then export PDF, PNG or HTML. Everything stays in the browser.
+
+**WiFi monitoring** — Python and Scapy for authorized network discovery, ARP inventory, DNS inspection and packet analysis.
+
+**NWExX Stego Linker** — A Python tool for creating clickable media with hidden links and generating web pages.
+
+**Portfolio** — A Three.js gallery with adaptive rendering, a section-aware soundtrack and a private content editor on Vercel.
+
+</details>
+
+<details>
+<summary><strong>Experience, education & awards</strong></summary>
+
+**May – Aug 2025 · Remote**<br>
+Ethical Hacking with AI Intern<br>
+Internshala Trainings · Remote<br>
+I scored 88% in an eight-week program covering OWASP Top 10 assessments, networking, SQL injection, cross-site scripting, security automation and vulnerability reporting.
+
+**Jan – Mar 2024**<br>
+Full Stack Development Intern<br>
+Zephyr Technologies and Solutions · Mangalore<br>
+I helped build and improve the performance of web applications and received the Best Intern award.
+
+**Education**
+
+- B.Tech in Information Science and Engineering, NMAM Institute of Technology, Nitte (2024–2027) · CGPA 7.0
+- Diploma in Computer Science, Vivekananda Polytechnic College, Puttur (2021–2024) · 71%
+
+**Certifications and awards**
+
+- August 2025 · Ethical Hacking with AI · Internshala Trainings · 88%
+- Best Intern · Full Stack Development · Zephyr Technologies and Solutions
+- Course certificate · UI/UX Design & HTML Advanced
+
+</details>
+
+<details>
+<summary><strong>Technical skills & languages</strong></summary>
+
+**Development**<br>
+Python, Java, C, JavaScript, PHP, SQL, HTML, CSS, React, REST APIs, Node.js, FastAPI, Tailwind CSS, Electron, Capacitor
+
+**AI & machine learning**<br>
+PyTorch, scikit-learn, Hugging Face Transformers, ONNX Runtime, CNNs, Vision Transformers, EfficientNet, DINOv2, CLIP, diffusion models, Grad-CAM, SHAP
+
+**Security & testing**<br>
+VAPT, OWASP Top 10, packet analysis, vulnerability reporting, two-factor authentication, WebAuthn, Burp Suite, Wireshark, Nmap, Scapy, Pytest, Playwright
+
+**Data & infrastructure**<br>
+PostgreSQL, SQLite, MySQL, MongoDB, SQL Server, Git, Docker, Linux (Kali and Arch)
+
+**Languages**<br>
+English, Hindi, Kannada
+
+</details>
+
+<details>
+<summary><strong>GitHub activity & language dashboard · updated daily</strong></summary>
+
+[![Daily GitHub activity and language distribution](./activity/eclipse-9d713ac981691e.svg)](https://github.com/NEXxUS-07?tab=repositories)
+
+</details>
