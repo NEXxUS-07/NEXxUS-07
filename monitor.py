@@ -132,6 +132,39 @@ output=Path('activity')/('eclipse-'+hashlib.sha256(data.encode()).hexdigest()[:1
 readme=Path('README.md')
 updated,n=re.subn(r'\./activity/eclipse-[a-f0-9]+\.svg','./'+str(output),readme.read_text())
 assert n==1
+# Compact, themed GitHub summary for the top-level README.
+mini=['<svg xmlns="http://www.w3.org/2000/svg" width="1122" height="248" viewBox="0 0 1122 248"><rect width="1122" height="248" fill="#090808"/><path d="M14 52H1108M14 245H1108M531 68V223" stroke="#aa683a"/><text x="31" y="37" font-family="Georgia,serif" font-weight="bold" font-size="35" fill="#fff2d4">GitHub activity</text>']
+def label(x,y,s,size=16,color='#eeddbd',align='start'):
+    mini.append(f'<text x="{x}" y="{y}" font-family="monospace" text-anchor="{align}" font-size="{size}" fill="{color}">{s}</text>')
+label(1088,35,'PUBLIC EVENTS  /  14 DAYS     +     CONTRIBUTIONS  /  30 WEEKS',14,'#ffc175','end')
+for j in range(5):
+    y=184-26*j
+    mini.append(f'<path d="M56 {y}H491" stroke="#352721"/>')
+    label(44,y+5,j*scale//4,14,align='end')
+for i in (0,4,9,13):label(58+i*33,204,days[i][5:],14,align='middle')
+for arr,color,x,key in zip(series,['#ffcf74','#f06830'],[60,234],['Pushes','PR events']):
+    pts=' '.join(f'{58+i*33},{184-104*n/scale}' for i,n in enumerate(arr))
+    mini.append(f'<polygon points="58,184 {pts} 487,184" fill="{color}" opacity=".08"/><polyline points="{pts}" stroke="{color}" fill="none" stroke-width="3"/><path d="M{x} 226h36" stroke="{color}" stroke-width="4"/>')
+    label(x+48,231,key)
+trail=[]
+for i,week in enumerate(weeks[-30:]):
+    for j,d in enumerate(week):
+        x=559+18*i;y=77+18*j
+        c=['#372116','#85442a','#c66a36','#f19841','#ffdb7e'][min(4,d['contributionCount'])]
+        mini.append(f'<rect x="{x}" y="{y}" width="14" height="14" rx="2" fill="{c}"/>')
+    trail.extend(f'{566+18*i},{84+18*j}' for j in (range(len(week)) if i%2==0 else reversed(range(len(week)))))
+mini.append('<path d="M'+' '.join(trail)+'" stroke="#ffdc84" stroke-width="6" stroke-linejoin="round" fill="none" pathLength="1000" stroke-dasharray="24 976" stroke-linecap="round"/><style>@media(prefers-reduced-motion:no-preference){path[pathLength]{animation:run 35s linear infinite}polyline{stroke-dasharray:1400;animation:trace 2s ease-out}}@keyframes run{to{stroke-dashoffset:-1000}}@keyframes trace{from{stroke-dashoffset:1400}}</style>')
+label(559,229,str(sum(d['contributionCount'] for w in weeks[-30:] for d in w))+' contributions')
+label(1090,229,str(today)+' UTC',15,'#d8ae79','end')
+mini.append('</svg>')
+brief=''.join(mini)
+short=Path('activity')/('summary-'+hashlib.sha256(brief.encode()).hexdigest()[:14]+'.svg')
+updated,n=re.subn(r'\./activity/summary-[a-f0-9]+\.svg','./'+str(short),updated)
+assert n==1
+short.write_text(brief)
+for old in short.parent.glob('summary-*.svg'):
+    if old!=short:old.unlink()
+
 output.write_text(data)
 readme.write_text(updated)
 for old in output.parent.glob('eclipse-*.svg'):
