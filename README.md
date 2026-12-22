@@ -1,5 +1,5 @@
 <a href="https://kaushiknexx.vercel.app/"><img width="100%" src="./hyperion/cover.svg" alt="Kaushik DB · Puttur, India · AI, full-stack development and security · Open to work · Class of 2027"></a>
-<a href="https://kaushiknexx.vercel.app/"><img width="20%" src="./hyperion/tap0.svg" alt="Portfolio"></a><a href="https://kaushiknexx.vercel.app/reading.html"><img width="20%" src="./hyperion/tap1.svg" alt="Résumé"></a><a href="https://github.com/NEXxUS-07?tab=repositories"><img width="20%" src="./hyperion/tap2.svg" alt="GitHub"></a><a href="https://www.linkedin.com/in/kaushikdb/"><img width="20%" src="./hyperion/tap3.svg" alt="LinkedIn"></a><a href="https://kaushiknexx.vercel.app/#contact"><img width="20%" src="./hyperion/tap4.svg" alt="Contact"></a>
+<a href="https://kaushiknexx.vercel.app/"><img width="20%" src="./hyperion/link0.svg" alt="Portfolio"></a><a href="https://kaushiknexx.vercel.app/reading.html"><img width="20%" src="./hyperion/link1.svg" alt="Résumé"></a><a href="https://github.com/NEXxUS-07?tab=repositories"><img width="20%" src="./hyperion/link2.svg" alt="GitHub"></a><a href="https://www.linkedin.com/in/kaushikdb/"><img width="20%" src="./hyperion/link3.svg" alt="LinkedIn"></a><a href="https://kaushiknexx.vercel.app/#contact"><img width="20%" src="./hyperion/link4.svg" alt="Contact"></a>
 <a href="https://kaushiknexx.vercel.app/#projects"><img width="100%" src="./hyperion/projects.svg" alt="3D project gallery · SkinFair AI, 77.4% balanced accuracy on 1,503 held-out images · NEXXSNAP · WiFi tools · Stego"></a>
 <a href="https://github.com/NEXxUS-07/NEXXSNAP"><img width="33.3%" src="./hyperion/card0.svg" alt="NEXXSNAP"></a><a href="https://github.com/NEXxUS-07/NEXXUS-WIFI-TOOLS"><img width="33.3%" src="./hyperion/card1.svg" alt="WiFi Tools"></a><a href="https://github.com/NEXxUS-07/NWExX-SETGO"><img width="33.3%" src="./hyperion/card2.svg" alt="Stego"></a>
 <a href="https://kaushiknexx.vercel.app/#skills"><img width="100%" src="./hyperion/tools.svg" alt="Python, React, PyTorch, SQL and Docker"></a>
@@ -7,7 +7,7 @@
 [![14 days of public push and pull request events and a 30-week contribution calendar](./activity/summary-67f4fb5879d946.svg)](https://github.com/NEXxUS-07?tab=overview)
 
 <details>
-<summary><strong>Experience, education & awards</strong></summary>
+<summary><a href="https://kaushiknexx.vercel.app/reading.html#experience" title="View experience"><img src="./hyperion/education.svg" width="19" height="19" align="center" alt="View experience"></a> &nbsp;<strong>Experience, education & awards</strong></summary>
 
 I study Information Science and Engineering at **NMAM Institute of Technology**. I build offline AI tools, browser extensions and network monitoring software. My project interests include explainable AI, model fairness and privacy-preserving browser tools.
 
@@ -37,7 +37,7 @@ I helped build and improve the performance of web applications and received the 
 </details>
 
 <details>
-<summary><strong>Technical skills & languages</strong></summary>
+<summary><a href="https://kaushiknexx.vercel.app/reading.html#skills" title="View skills"><img src="./hyperion/code.svg" width="19" height="19" align="center" alt="View skills"></a> &nbsp;<strong>Technical skills & languages</strong></summary>
 
 **Development**<br>
 Python, Java, C, JavaScript, PHP, SQL, HTML, CSS, React, REST APIs, Node.js, FastAPI, Tailwind CSS, Electron, Capacitor
@@ -57,7 +57,7 @@ English, Hindi, Kannada
 </details>
 
 <details>
-<summary><strong>Project results, architecture & testing</strong></summary>
+<summary><a href="https://kaushiknexx.vercel.app/reading.html#work" title="View projects"><img src="./hyperion/layers.svg" width="19" height="19" align="center" alt="View projects"></a> &nbsp;<strong>Projects, architecture & testing</strong></summary>
 
 [SkinFair](https://github.com/NEXxUS-07/SkinFair) · [NEXXSNAP](https://github.com/NEXxUS-07/NEXXSNAP) · [WiFi tools](https://github.com/NEXxUS-07/NEXXUS-WIFI-TOOLS) · [Stego](https://github.com/NEXxUS-07/NWExX-SETGO) · [3D portfolio](https://github.com/NEXxUS-07/Portfolio)
 
@@ -82,7 +82,9 @@ A separate model locates the affected area and covers 24 conditions. It reached 
 </details>
 
 <details>
-<summary><strong>GitHub activity & language dashboard · updated daily</strong></summary>
+<summary><a href="https://github.com/NEXxUS-07?tab=repositories" title="View repositories"><img src="./hyperion/activity.svg" width="19" height="19" align="center" alt="View repositories"></a> &nbsp;<strong>GitHub activity & languages</strong></summary>
+
+Updated daily from public GitHub data.
 
 [![Daily GitHub activity and language distribution](./activity/eclipse-874eb055a451ea.svg)](https://github.com/NEXxUS-07?tab=repositories)
 
