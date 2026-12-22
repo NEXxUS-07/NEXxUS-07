@@ -1,12 +1,16 @@
-<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/identity.svg" width="100%" alt="Kaushik DB · NEXxUS-07 · Puttur, India · AI, full-stack development and security · Class of 2027 · Open to entry-level roles"></a>
+<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/hybrid.svg" width="100%" alt="Kaushik DB · NEXxUS-07 · Puttur, India · AI, full-stack development and security · Class of 2027 · Open to entry-level roles"></a>
 
-<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/nav0.svg" width="20%" alt="Portfolio"></a><a href="https://kaushiknexx.vercel.app/reading.html"><img src="./sheets/nav1.svg" width="20%" alt="Résumé"></a><a href="https://github.com/NEXxUS-07?tab=repositories"><img src="./sheets/nav2.svg" width="20%" alt="GitHub"></a><a href="https://www.linkedin.com/in/kaushikdb/"><img src="./sheets/nav3.svg" width="20%" alt="LinkedIn"></a><a href="https://kaushiknexx.vercel.app/#contact"><img src="./sheets/nav4.svg" width="20%" alt="Contact"></a>
+<a href="https://kaushiknexx.vercel.app/"><img src="./sheets/quick0.svg" width="20%" alt="Portfolio"></a><a href="https://kaushiknexx.vercel.app/reading.html"><img src="./sheets/quick1.svg" width="20%" alt="Résumé"></a><a href="https://github.com/NEXxUS-07?tab=repositories"><img src="./sheets/quick2.svg" width="20%" alt="GitHub"></a><a href="https://www.linkedin.com/in/kaushikdb/"><img src="./sheets/quick3.svg" width="20%" alt="LinkedIn"></a><a href="https://kaushiknexx.vercel.app/#contact"><img src="./sheets/quick4.svg" width="20%" alt="Contact"></a>
 
-<a href="https://kaushiknexx.vercel.app/#projects"><img src="./sheets/reel.svg" width="100%" alt="Project reel · SkinFair, NEXXSNAP, WiFi monitoring and NWExX Stego. Open the interactive gallery."></a>
+<a href="https://kaushiknexx.vercel.app/#projects"><img src="./sheets/showcase.svg" width="100%" alt="Project reel · SkinFair, NEXXSNAP, WiFi monitoring and NWExX Stego. Open the interactive gallery."></a>
 
 [SkinFair](https://github.com/NEXxUS-07/SkinFair) · [NEXXSNAP](https://github.com/NEXxUS-07/NEXXSNAP) · [WiFi tools](https://github.com/NEXxUS-07/NEXXUS-WIFI-TOOLS) · [Stego](https://github.com/NEXxUS-07/NWExX-SETGO) · [3D portfolio](https://github.com/NEXxUS-07/Portfolio)
 
-I study Information Science and Engineering at **NMAM Institute of Technology**. I build offline AI tools, browser extensions and network monitoring software.
+![Python, React, PyTorch, SQL and Docker](./sheets/toolkit.svg)
+
+I study Information Science and Engineering at **NMAM Institute of Technology**. I build offline AI tools, browser extensions and network monitoring software. My project interests include explainable AI, model fairness and privacy-preserving browser tools.
+
+[Download résumé (PDF)](https://kaushiknexx.vercel.app/assets/Kaushik-DB.pdf) · [Email me](mailto:kaushikdb2004@gmail.com)
 
 <details>
 <summary><strong>Project results, architecture & testing</strong></summary>
@@ -80,6 +84,6 @@ English, Hindi, Kannada
 <details>
 <summary><strong>GitHub activity & language dashboard · updated daily</strong></summary>
 
-[![Daily GitHub activity and language distribution](./activity/eclipse-9d713ac981691e.svg)](https://github.com/NEXxUS-07?tab=repositories)
+[![Daily GitHub activity and language distribution](./activity/eclipse-874eb055a451ea.svg)](https://github.com/NEXxUS-07?tab=repositories)
 
 </details>

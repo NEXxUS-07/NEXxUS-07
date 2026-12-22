@@ -76,6 +76,45 @@ for i,(name,n) in enumerate([('Pull requests',types['PullRequestEvent']),('Pushe
     y=471+i*43;text(758,y,name,16);text(1038,y,n,16,colors[[1,0,2,3][i]],'end')
     rect(758,y+9,280,6,grid);rect(758,y+9,280*n/max(1,len(events)),6,colors[[1,0,2,3][i]])
 text(758,640,'Public events · 14 days',15,gray)
+# Public contribution calendar. Use the same data for streaks and weekly totals.
+import subprocess
+query='{user(login:"NEXxUS-07"){contributionsCollection{totalPullRequestContributions contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'
+collection=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))['data']['user']['contributionsCollection']
+weeks=[w['contributionDays'] for w in collection['contributionCalendar']['weeks']]
+counts=[d['contributionCount'] for w in weeks for d in w]
+current=best=0
+for n in (counts if counts[-1] else counts[:-1]):
+    current=current+1 if n else 0
+    best=max(best,current)
+svg[0]=svg[0].replace('670','1220')
+panel(20,666,1040,340,'Contributions',green)
+text(1036,704,'Rolling year · GitHub calendar',17,gray,'end')
+for i,(name,v) in enumerate([('Contributions',sum(counts)),('Current streak',str(current)+' d'),('Best streak',str(best)+' d'),('PRs opened',collection['totalPullRequestContributions']),('Stars',sum(r['stargazers_count'] for r in repos)),('Forks',sum(r['forks_count'] for r in repos))]):
+    text(46+i*169,765,v,29,white,'start',700)
+    text(46+i*169,793,name,17,gray)
+path=[]
+for i,w in enumerate(weeks):
+    for j,d in enumerate(w):
+        x=46+i*18.6;y=814+j*19
+        n=d['contributionCount']
+        rect(x,y,15,15,['#261821','#773122','#c8451d','#ff773d','#ffd289'][min(4,n)])
+    path.extend((46+i*18.6+7.5,821.5+j*19) for j in (range(len(w)) if i%2==0 else reversed(range(len(w)))))
+points=' '.join(f'{x:.1f},{y}' for x,y in path)
+add(f'<path class="snake" d="M{points}" pathLength="1000" stroke="#ffbc70" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 986"/>')
+add('<style>@keyframes crawl{to{stroke-dashoffset:-1000}}@media(prefers-reduced-motion:no-preference){.snake{animation:crawl 46s linear infinite}}</style>')
+text(46,979,weeks[0][0]['date'],16,gray)
+text(1030,979,weeks[-1][-1]['date'],16,gray,'end')
+text(540,979,f'{sum(n>0 for n in counts)} active days · Most code by bytes in {top[0][0]}',17,white,'middle')
+panel(20,1022,504,178,'Weekly contributions',cyan)
+totals=[sum(d['contributionCount'] for d in w) for w in weeks[-12:]]
+for i,v in enumerate(totals):
+    h=55*v/max(1,max(totals))
+    rect(45+i*39,1180-h,25,max(2,h),green if v else grid)
+    text(58+i*39,1171-h,v,14,gray,'middle')
+panel(538,1022,522,178,'Latest pushes',gold)
+for i,r in enumerate(sorted(repos,key=lambda r:r['pushed_at'],reverse=True)[:3]):
+    text(562,1110+i*33,r['name'][:26],18,white)
+    text(1034,1110+i*33,r['pushed_at'][:10],16,gray,'end')
 add("""<style>
 @keyframes trace{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
 polyline{stroke-dasharray:1400;animation:trace 2.4s ease-out}
