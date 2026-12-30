@@ -4,7 +4,7 @@
 <a href="https://github.com/NEXxUS-07/NEXXSNAP"><img width="33.3%" src="./hyperion/card0.svg" alt="NEXXSNAP"></a><a href="https://github.com/NEXxUS-07/NEXXUS-WIFI-TOOLS"><img width="33.3%" src="./hyperion/card1.svg" alt="WiFi Tools"></a><a href="https://github.com/NEXxUS-07/NWExX-SETGO"><img width="33.3%" src="./hyperion/card2.svg" alt="Stego"></a>
 <a href="https://kaushiknexx.vercel.app/#skills"><img width="100%" src="./hyperion/tools.svg" alt="Python, React, PyTorch, SQL and Docker"></a>
 
-[![14 days of public push and pull request events and a 30-week contribution calendar](./activity/summary-7c8a30f7398911.svg)](https://github.com/NEXxUS-07?tab=overview)
+[![14 days of public push and pull request events and a 30-week contribution calendar](./activity/summary-735c8002056dc9.svg)](https://github.com/NEXxUS-07?tab=overview)
 
 <details>
 <summary><a href="https://kaushiknexx.vercel.app/reading.html#experience" title="View experience"><img src="./hyperion/education.svg" width="19" height="19" align="center" alt="View experience"></a> &nbsp;<strong>Experience, education & awards</strong></summary>
@@ -86,6 +86,6 @@ A separate model locates the affected area and covers 24 conditions. It reached 
 
 Updated daily from public GitHub data.
 
-[![Daily GitHub activity and language distribution](./activity/eclipse-8de6a542c85604.svg)](https://github.com/NEXxUS-07?tab=repositories)
+[![Daily GitHub activity and language distribution](./activity/eclipse-0a38e71c452bd0.svg)](https://github.com/NEXxUS-07?tab=repositories)
 
 </details>
